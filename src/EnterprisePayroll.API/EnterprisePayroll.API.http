@@ -1,0 +1,6 @@
+@EnterprisePayroll.API_HostAddress = http://localhost:5080
+
+GET {{EnterprisePayroll.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
